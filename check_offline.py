@@ -149,13 +149,14 @@ def check(channel, write):
         assert abs(widths[0]-widths[2]) < abs(widths[0]-widths[1]),widths
         if write:
             page.locator('#products').screenshot(path=str(ROOT/'proofs/products.png'))
-            page.add_style_tag(content='''@page { size: A4; margin: 14mm; }
+            print_style = page.add_style_tag(content='''@page { size: A4; margin: 14mm; }
                 header,footer,.heading,#simulate-fallback,.product-control{display:none!important}
                 main{padding:0}
                 #products h2{break-after:avoid}
                 .product-sample{break-inside:avoid}
                 .slide-proof div{font-size:46px}''')
             page.pdf(path=str(ROOT/'proofs/products.pdf'),prefer_css_page_size=True,print_background=True)
+            print_style.evaluate('node => node.remove()')
         open_tab('type')
         page.locator('#reset').click()
         if write:

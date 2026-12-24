@@ -342,7 +342,11 @@ def archive_release(output, files, character_count):
     archive=output/f"Velioo-{CONFIG['version']}.zip"
     date=time.gmtime(int(os.environ['SOURCE_DATE_EPOCH']))[:6]
     entries={path.relative_to(output).as_posix():path.read_bytes() for path in files}
-    entries.update({'OFL.txt':(ROOT/'OFL.txt').read_bytes(),'velioo-ui.css':(output/'velioo-ui.css').read_bytes()})
+    entries.update({'OFL.txt':(ROOT/'OFL.txt').read_bytes(),
+                    'LICENSE.txt':(ROOT/'LICENSE.txt').read_bytes(),
+                    'velioo.css':(ROOT/'velioo.css').read_bytes(),
+                    'velioo-ui.css':(output/'velioo-ui.css').read_bytes(),
+                    'fonts/SHA256SUMS':(output/'fonts/SHA256SUMS').read_bytes()})
     entries['README.txt']=ZIP_README.replace('{version}',CONFIG['version']).replace('{characters}',str(character_count)).encode()
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
         for name,data in sorted(entries.items()):
@@ -359,6 +363,7 @@ def main():
     output=parser.parse_args().output.resolve()
     font_dir=output/'fonts'
     web_dir=font_dir/'webfonts'
+    print('Loading Velioo masters and static UFOs...', flush=True)
     ds = DesignSpaceDocument.fromfile(ROOT / 'sources/Velioo.designspace')
     ds.loadSourceFonts(ufoLib2.Font.open)
     for instance in ds.instances:
@@ -367,7 +372,9 @@ def main():
     default = ds.findDefault().font.info
     win = (default.openTypeOS2WinAscent, default.openTypeOS2WinDescent)
     assert all((f.info.openTypeOS2WinAscent, f.info.openTypeOS2WinDescent) == win for f in [s.font for s in ds.sources] + list(statics.values())), 'Windows metrics differ between sources'
+    print('Checking vertical bounds...', flush=True)
     check_win([s.font for s in ds.sources] + list(statics.values()), win)
+    print('Compiling the variable family...', flush=True)
     variable = compileVariableTTF(ds, useProductionNames=False, flattenComponents=True)
     if CONFIG.get('smallShift'):
         exact_small(variable, CONFIG['smallShift'])
@@ -377,7 +384,9 @@ def main():
     set_release_metadata(variable)
     files = save(variable, font_dir/'variable/VeliooVariable.ttf', web_dir)
     files.append(friendly_web(variable, web_dir))
+    print('Compiling and autohinting 18 static faces...', flush=True)
     files += compile_statics(statics,font_dir,web_dir)
+    print('Compiling Office and compact UI families...', flush=True)
     files += compile_office(statics,font_dir)
     from integration import build_ui
     files.append(build_ui(variable, output))

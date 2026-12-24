@@ -5,7 +5,7 @@ import zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 FILES=('README.md','ACCEPTANCE.md','OFL.txt','LICENSE.txt','release.json','requirements.txt','requirements-qa.txt',
-       'build.py','rebuild.cmd','prepare.py','drawing.py','pilot.py','verify.py','check_spacing.py',
+       'build.py','rebuild.cmd','prepare.py','drawing.py','pilot.py','verify.py','verify_rename.py','check_spacing.py',
        'check_browser.py','check_offline.py','serve.py','start.cmd','package_release.py','audit_release.py',
        'integration.py','spacing.py','export_specimen.py','export_outline.py',
        'velioo.css','velioo-ui.css','Velioo.html','PROVENANCE.json',

@@ -1,0 +1,45 @@
+@font-face {
+  font-family: "Velioo UI";
+  src: url("./fonts/ui/VeliooUI.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-0148, U+014A-017F, U+0192, U+01A0-01A1, U+01AF-01B0, U+0218-021B, U+0237, U+02BC, U+02C4-02C5, U+02DD, U+02E2, U+02EE, U+0300-0304, U+0306-030A, U+030C, U+031B, U+0323, U+0327-0328, U+0401, U+0404, U+0406-0407, U+040E, U+0410-044F, U+0451, U+0454, U+0456-0457, U+045E, U+0490-0493, U+049A-049B, U+04A2-04A3, U+04AE-04B1, U+04BA-04BB, U+04D8-04D9, U+04E8-04E9, U+0E3F, U+1D43, U+1D49, U+1D52, U+1D58, U+1E24-1E25, U+1E36-1E37, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2007-200B, U+2010-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089, U+20A6, U+20A9-20AC, U+20B1, U+20B4, U+20B9-20BA, U+20BD, U+20BF, U+2103, U+2109, U+2116, U+2122, U+2153-2154, U+215B-215E, U+2190-2199, U+21A9, U+21B5, U+21BA-21BB, U+21D0, U+21D2, U+21D4, U+21E5, U+21E7, U+2212, U+221E, U+2248, U+2260, U+2264-2265, U+22EF, U+2303-2304, U+2315, U+2318, U+2325-2326, U+232B, U+238B, U+23CE, U+2423, U+25A0-25A1, U+25B2, U+25B4, U+25B6, U+25B8, U+25BC, U+25BE, U+25C0, U+25C2, U+25C6, U+25CB, U+25CF, U+2605, U+2665, U+26A0, U+2713, U+2715, U+2717, U+276E-276F;
+}
+@font-face {
+  font-family: "Velioo UI fallback";
+  src: local("Arial");
+  font-weight: 400;
+  size-adjust: 104%;
+  ascent-override: 93.149%;
+  descent-override: 23.193%;
+  line-gap-override: 0%;
+  unicode-range: U+0020-007E, U+00A0-0148, U+014A-017F, U+0192, U+01A0-01A1, U+01AF-01B0, U+0218-021B, U+0237, U+02BC, U+02C4-02C5, U+02DD, U+02E2, U+02EE, U+0300-0304, U+0306-030A, U+030C, U+031B, U+0323, U+0327-0328, U+0401, U+0404, U+0406-0407, U+040E, U+0410-044F, U+0451, U+0454, U+0456-0457, U+045E, U+0490-0493, U+049A-049B, U+04A2-04A3, U+04AE-04B1, U+04BA-04BB, U+04D8-04D9, U+04E8-04E9, U+0E3F, U+1D43, U+1D49, U+1D52, U+1D58, U+1E24-1E25, U+1E36-1E37, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2007-200B, U+2010-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089, U+20A6, U+20A9-20AC, U+20B1, U+20B4, U+20B9-20BA, U+20BD, U+20BF, U+2103, U+2109, U+2116, U+2122, U+2153-2154, U+215B-215E, U+2190-2199, U+21A9, U+21B5, U+21BA-21BB, U+21D0, U+21D2, U+21D4, U+21E5, U+21E7, U+2212, U+221E, U+2248, U+2260, U+2264-2265, U+22EF, U+2303-2304, U+2315, U+2318, U+2325-2326, U+232B, U+238B, U+23CE, U+2423, U+25A0-25A1, U+25B2, U+25B4, U+25B6, U+25B8, U+25BC, U+25BE, U+25C0, U+25C2, U+25C6, U+25CB, U+25CF, U+2605, U+2665, U+26A0, U+2713, U+2715, U+2717, U+276E-276F;
+}
+@font-face {
+  font-family: "Velioo UI fallback";
+  src: local("Arial Bold");
+  font-weight: 500 700;
+  size-adjust: 104%;
+  ascent-override: 93.149%;
+  descent-override: 23.193%;
+  line-gap-override: 0%;
+  unicode-range: U+0020-007E, U+00A0-0148, U+014A-017F, U+0192, U+01A0-01A1, U+01AF-01B0, U+0218-021B, U+0237, U+02BC, U+02C4-02C5, U+02DD, U+02E2, U+02EE, U+0300-0304, U+0306-030A, U+030C, U+031B, U+0323, U+0327-0328, U+0401, U+0404, U+0406-0407, U+040E, U+0410-044F, U+0451, U+0454, U+0456-0457, U+045E, U+0490-0493, U+049A-049B, U+04A2-04A3, U+04AE-04B1, U+04BA-04BB, U+04D8-04D9, U+04E8-04E9, U+0E3F, U+1D43, U+1D49, U+1D52, U+1D58, U+1E24-1E25, U+1E36-1E37, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2007-200B, U+2010-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089, U+20A6, U+20A9-20AC, U+20B1, U+20B4, U+20B9-20BA, U+20BD, U+20BF, U+2103, U+2109, U+2116, U+2122, U+2153-2154, U+215B-215E, U+2190-2199, U+21A9, U+21B5, U+21BA-21BB, U+21D0, U+21D2, U+21D4, U+21E5, U+21E7, U+2212, U+221E, U+2248, U+2260, U+2264-2265, U+22EF, U+2303-2304, U+2315, U+2318, U+2325-2326, U+232B, U+238B, U+23CE, U+2423, U+25A0-25A1, U+25B2, U+25B4, U+25B6, U+25B8, U+25BC, U+25BE, U+25C0, U+25C2, U+25C6, U+25CB, U+25CF, U+2605, U+2665, U+26A0, U+2713, U+2715, U+2717, U+276E-276F;
+}
+.velioo-ui {
+  font-family: "Velioo UI", "Velioo UI fallback", "Noto Sans", system-ui, sans-serif;
+  font-synthesis: none;
+  font-optical-sizing: none;
+  line-height: 1.45;
+}
+.velioo-literal { font-feature-settings: "calt" 0, "liga" 0; }
+.velioo-id { font-feature-settings: "ss02" 1, "zero" 1, "calt" 0, "liga" 0; }
+.velioo-ui:is(:lang(ru), :lang(uk), :lang(be), :lang(kk), :lang(en)), .velioo-ui [lang]:is(:lang(ru), :lang(uk), :lang(be), :lang(kk), :lang(en)) { font-family: "Velioo UI", "Velioo UI fallback", "Noto Sans", system-ui, sans-serif; }
+.velioo-ui:is(:lang(bg), :lang(sr), :lang(mk), :lang(el)), .velioo-ui [lang]:is(:lang(bg), :lang(sr), :lang(mk), :lang(el)) { font-family: "Noto Sans", system-ui, sans-serif; }
+.velioo-ui:is(:lang(ar)), .velioo-ui [lang]:is(:lang(ar)) { font-family: "Noto Sans Arabic", "Segoe UI", sans-serif; }
+.velioo-ui:is(:lang(he)), .velioo-ui [lang]:is(:lang(he)) { font-family: "Noto Sans Hebrew", "Segoe UI", sans-serif; }
+.velioo-ui:is(:lang(hi)), .velioo-ui [lang]:is(:lang(hi)) { font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif; }
+.velioo-ui:is(:lang(ja)), .velioo-ui [lang]:is(:lang(ja)) { font-family: "Noto Sans CJK JP", "Yu Gothic", sans-serif; }
+.velioo-ui:is(:lang(ko)), .velioo-ui [lang]:is(:lang(ko)) { font-family: "Noto Sans CJK KR", "Malgun Gothic", sans-serif; }
+.velioo-ui:is(:lang(zh)), .velioo-ui [lang]:is(:lang(zh)) { font-family: "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+.velioo-ui:is(:lang(zh-Hant), :lang(zh-TW), :lang(zh-HK)), .velioo-ui [lang]:is(:lang(zh-Hant), :lang(zh-TW), :lang(zh-HK)) { font-family: "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif; }

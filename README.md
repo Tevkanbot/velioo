@@ -2,7 +2,7 @@
 
 An open-source Cyrillic extension of Josh Puckett’s Allo v1.0.3, adapted for interfaces, websites and design work. Available as a three-axis variable TTF/WOFF2, 18 desktop and web styles, a Friendly web font, a compact UI font, and an Office quartet. SIL OFL 1.1.
 
-Open `Velioo.html` offline to test all the axes, faces and OpenType features. Download the ready-to-use files from the release.
+Open `Velioo.html` offline to test all the axes, faces and OpenType features. [Download the ready-to-use files](https://github.com/Tevkanbot/velioo/releases/latest) or [download the standalone specimen](https://github.com/Tevkanbot/velioo/releases/latest/download/Velioo.html).
 
 Кириллическое расширение Allo Джоша Пакетта для интерфейсов, сайтов и макетов. Редакция **1.0.3-ru.2** поддерживает русский, украинский, белорусский и казахский набор. Установочные семейства называются **Velioo** и **Velioo Variable**. Они могут стоять рядом с Allo.
 

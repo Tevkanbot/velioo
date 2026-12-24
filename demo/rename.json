@@ -1,0 +1,222 @@
+[
+  {
+    "file": "fonts/office/VeliooOffice-Bold.ttf",
+    "sha256": "c1be94b97991cd07d962cf5c19e455267d71c5cd2a33f8c0b9f1fc2d73443ef5",
+    "previousSha256": "a9ea8f12f5ecd688f65ec3d073584595a4060c94241b0b4402064e3250e260f7"
+  },
+  {
+    "file": "fonts/office/VeliooOffice-BoldOblique.ttf",
+    "sha256": "45b0d82cc65074cbda90615328cebdd00b52cc3752348c99e5f369421fa29c0d",
+    "previousSha256": "b0c5a42e5d257c8cd742b79d1aa4a2b27d4c43a0470b5e89b5c26d9a0ab55497"
+  },
+  {
+    "file": "fonts/office/VeliooOffice-Oblique.ttf",
+    "sha256": "8621f6c805d6a95aa3f44a22a16f5c9e6727ea30200853d23c49f0e2b924b7a7",
+    "previousSha256": "4c22a2a77a3dec4036a388a057f970e9e66befcab734e1bb4dc9f8054c09eb29"
+  },
+  {
+    "file": "fonts/office/VeliooOffice-Regular.ttf",
+    "sha256": "800edf40a09891a83bf117c99105a5064ae06e41445a910db9bdada33cf8a060",
+    "previousSha256": "61a3c2f3c0f910106cf83985c9afebaf76c3e2e0ce3c04736390dafb254d58c0"
+  },
+  {
+    "file": "fonts/otf/Velioo-Black.otf",
+    "sha256": "9b7a5d2bbb33a5ff792ecf2f5126eb7a48b1ff31991edffc7b4295ef442d1fad",
+    "previousSha256": "9ac1fdc49f119c0e73ab7b8f8bab14d3960234cbce0f270621e8582154b466a1"
+  },
+  {
+    "file": "fonts/otf/Velioo-BlackOblique.otf",
+    "sha256": "cf1f9aae367584b30b9b2e0c7ebbb6c3786f224128f2eb4a686a14f8ac88f4a6",
+    "previousSha256": "d03a19f1a2d7e3596d6a2214427c404e2935fb560c3a8114556450d481870115"
+  },
+  {
+    "file": "fonts/otf/Velioo-Bold.otf",
+    "sha256": "17dd0eb6e3a7bc3703492474119e720e3a69291fe994a45f0ea4de3c8453586f",
+    "previousSha256": "c6935a310c884276578b766fce0371c030ed69df096c733c9f7608b2195ce12e"
+  },
+  {
+    "file": "fonts/otf/Velioo-BoldOblique.otf",
+    "sha256": "51e9951fc7c1aee26c9fda0bb039620d435ddc72f42b992f00efb728b7054c3e",
+    "previousSha256": "436da737e62c945cea0fe39d9efa5b1bf94d92b3721b87a57abffcb0e1708061"
+  },
+  {
+    "file": "fonts/otf/Velioo-ExtraBold.otf",
+    "sha256": "4f6da3a27419193f4db6885cc9b52b33e2cc1ce553e4602921679eae1cfbbf70",
+    "previousSha256": "551080c144317a7cabc5eb5bd17e54b978d98847c80d5c5a385cb3857eab8b7a"
+  },
+  {
+    "file": "fonts/otf/Velioo-ExtraBoldOblique.otf",
+    "sha256": "9facdd9b2719c18773c7e01e47c6330ed3a1360aa8e6887c4b695d1551578274",
+    "previousSha256": "d9014158b9db455ec7cee15d3fe50c195e7ae43131842c621e9893f55e81028a"
+  },
+  {
+    "file": "fonts/otf/Velioo-ExtraLight.otf",
+    "sha256": "62b745bbb2d1bff343bdfdcfda90aafbd13df4500fa779ccb6fd113e5e8dd3c2",
+    "previousSha256": "29540d00fa6a96e14c55dd1d102a9d1f6190a44f2a38d017e60d59742c512f0c"
+  },
+  {
+    "file": "fonts/otf/Velioo-ExtraLightOblique.otf",
+    "sha256": "8060740b0792bafbd5273d40e995a29247c808752d792505a96c8c4f1eaccf81",
+    "previousSha256": "178a5b6485147a20c1ab9af0b599a36c0d2839598d66dc428d85407cfe5aa4da"
+  },
+  {
+    "file": "fonts/otf/Velioo-Light.otf",
+    "sha256": "dfa592b0aac196bf8869f681e9b67006e59798fa543314ad720aa170bcf6fe6f",
+    "previousSha256": "70e969538c2040a3115674019f82a07dd908c570e1b05f74ba35c0b6f0d451be"
+  },
+  {
+    "file": "fonts/otf/Velioo-LightOblique.otf",
+    "sha256": "d10d5d1c6590a4f58bfd7bc241d784de9c96c2f91ce143ef76dcb6eac262ffbd",
+    "previousSha256": "b96837454bf7d795432d503fddd407418d91ae669507bd94c950de98263f81e5"
+  },
+  {
+    "file": "fonts/otf/Velioo-Medium.otf",
+    "sha256": "b8eff6cbfd5b753cb34e3d06f3a04c66fb54f50d9177575884ccb560631fd36f",
+    "previousSha256": "bc956160eeabcac2482887ae53ec2f985ddf31702953bca651f849093f0339b1"
+  },
+  {
+    "file": "fonts/otf/Velioo-MediumOblique.otf",
+    "sha256": "c66f55dcaa7b7ffab61155a36a688ff74ab8c83f38d9707c0c8d38447d1710c4",
+    "previousSha256": "0f69024484a70aa9129f6729c709ee3f29c5955ed95bbd9fd45980a4943defa2"
+  },
+  {
+    "file": "fonts/otf/Velioo-Oblique.otf",
+    "sha256": "efac91a2134e0c8769171d43a6069d14a06f277869d1b38f248af2cf59c8f577",
+    "previousSha256": "725c8992f7152dadabe1ff8dc38e74f9ad09d3f66f592906d58aa405c4e9aaaa"
+  },
+  {
+    "file": "fonts/otf/Velioo-Regular.otf",
+    "sha256": "01baf3aa965f5b9c9d0b53c7e18207ffa1446004b2964c1dcbe9df45303d8d35",
+    "previousSha256": "2e329579b27054570537cfaf1018d77e6cdf2d027097896678ac590a7f7652fd"
+  },
+  {
+    "file": "fonts/otf/Velioo-SemiBold.otf",
+    "sha256": "923dd4b057bf87147215afeee48540a5d66a0e45b6fbcb68c90bf925a2e76a1c",
+    "previousSha256": "37fde093aecc36c4576fc3d7357c4f116c87677112c5a3c8d9a13fd7b7890534"
+  },
+  {
+    "file": "fonts/otf/Velioo-SemiBoldOblique.otf",
+    "sha256": "3c41fea39c57de6dd33274641052bacd720f9f0b5d8d5308bb46fead2d7a2ba7",
+    "previousSha256": "a0d4826c0188f075d672e5ac54bd68967cf1ccb5e9f0b882e61665729c98ce7d"
+  },
+  {
+    "file": "fonts/otf/Velioo-Thin.otf",
+    "sha256": "b073465e0b19f4dd8571217d13b78da84efe0ee6720dda5c1895b10f24db556e",
+    "previousSha256": "fdd997789f6777e3d9479490496fe79b24b455de26dddc322d7c48e95cd6d51d"
+  },
+  {
+    "file": "fonts/otf/Velioo-ThinOblique.otf",
+    "sha256": "6ecfa3fe5c4714214f4dd6d18619e25a543192c12b72d7ef761b91c2a443398f",
+    "previousSha256": "775fd0ece32a194c7419d72a1be38afc011251c21fabc4f409b142a2c0ef61e6"
+  },
+  {
+    "file": "fonts/ui/VeliooUI.woff2",
+    "sha256": "f5b7a51a01b4724bf396394fd93e926e8ac78dde11a4037a0d8893f5410284cd",
+    "previousSha256": "66f7ed68ce4f2af95df2ce28a4a962330f748fea1da56a07cccf97dcdb172756"
+  },
+  {
+    "file": "fonts/variable/VeliooVariable.ttf",
+    "sha256": "df44c7c628be9a502b2c50112406d85be0de86dab34cb9373d2932a27009bcdf",
+    "previousSha256": "0055b6a00d58911c3fb608b56fec3205706f1121ceaf09539be0b7991e49a618"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Black.woff2",
+    "sha256": "67ec990b29dcd0328b7b04d4443bb70974be536149a4343d192f87ef7defec61",
+    "previousSha256": "7ca11dfe4c438e2c9f5a72d2ddc5d52009903ce695e51c18a87475d6957d6cc2"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-BlackOblique.woff2",
+    "sha256": "2b3db26cc799d9bcf7bf2177d4158dfb22c02ccc683d377163b92e9a9e4ecf86",
+    "previousSha256": "b3748c66081fa219ad4124b94d340a3becc9820076fd96720692faf58786d617"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Bold.woff2",
+    "sha256": "672e784e035ad7686bdc3cdeb847cfca2e1099e7c157fb27e93cb2d6662c2028",
+    "previousSha256": "4530122b9f37da9b6fa37ffa36badc493c984227903a3d3cc854e3d363fa671d"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-BoldOblique.woff2",
+    "sha256": "5474684977d4454db2395ae4072d92b7810fd4baadbf23b7c28d336be5a2dea8",
+    "previousSha256": "bbda31da0e5a568dcf9852e8c3296a10428bfbcb520258cbe4265fe725a532a6"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-ExtraBold.woff2",
+    "sha256": "c10a18fd20bb697fce25c57e9105623b2a54eaea5363974880d59cbd992f286b",
+    "previousSha256": "513c449a283edbd4a3a045aa8412450025a583b5324b431af8e7eb8d3d765157"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-ExtraBoldOblique.woff2",
+    "sha256": "0b178d83dc07353f64af0d353b3aa618e792119acb848e7fc7bbacd11a26c9b3",
+    "previousSha256": "dfc538e4e52f096317f8ebd4afea98da77a4fa51397defe95c967f04f2241a72"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-ExtraLight.woff2",
+    "sha256": "4f9c85f680684c1ca3f9d773508b692804eb7a54ff720bf100e607d7e28a8370",
+    "previousSha256": "dd98484d5be65aae80648b94fcd102b119d05a24ff888f077b4bb262ee8434fe"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-ExtraLightOblique.woff2",
+    "sha256": "085637c88e8c2b76409a7648a921690ac9e6aed37a965f1fb9cd36f252dadbff",
+    "previousSha256": "98ddec7eb64be20dedcbd388d065b3e118b17f31e552ed0ac430b6b25697b9e0"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Light.woff2",
+    "sha256": "913f7e41888946b418453510f2c12cd9fe6892102cbea9c26bf61a548df661d3",
+    "previousSha256": "8f8eeff73d649f163b1921ed31c3877dcbf7c6c1ab160a7675a1de751475af39"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-LightOblique.woff2",
+    "sha256": "ed11fd500188d290719fda467bbcfc525ba9efdc53bd5fc35f3a907a09ef6b3f",
+    "previousSha256": "29dbd25da1d708c2f5a5b924336df469a67447c2f1da62a78888b062ec896c20"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Medium.woff2",
+    "sha256": "ac3336e59b33e7be7aad626b060e5f59820aa2face69339b49cb813a12d5670c",
+    "previousSha256": "9e7cafc759893073737ab27c6614aa1741499d5d5ca34e427409300e8a306b72"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-MediumOblique.woff2",
+    "sha256": "ed58b1f8c4c4010f1a304658418e2df9d4436ba9b767a74c32f31379cb4b14ed",
+    "previousSha256": "23ca5dc1c46a27e84893fc082909d327d23effebdf2b9740ea580542bc3dc6a9"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Oblique.woff2",
+    "sha256": "c280c406d89677488dd46f667673d59f2a35fa3b445fa45e2847a78232e8d3ba",
+    "previousSha256": "79a4c86297d9269b1af39c988a1547ba26a40ce9877f78dcc59ed9fcea26f0cc"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Regular.woff2",
+    "sha256": "1277add8613da15c9cfb5f6123113e200779385797bffcfa72b72f4328c07ba5",
+    "previousSha256": "fecbb692ad7df56a68257b5212407fbe8b05e86bbbc7ecea47cb2335c06414ea"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-SemiBold.woff2",
+    "sha256": "52d3e045a9a4768660db5902af5bc31a7d72bbfd0989daedccd159a3e9315c06",
+    "previousSha256": "7726057be0c20d7a7fb1aa2d03c6afb32826cefbae99ab1bcaea5866db506950"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-SemiBoldOblique.woff2",
+    "sha256": "826c7c02e7e8499a720d44f2d0b60cc761e0e0908d9314ba88efee106b724e14",
+    "previousSha256": "632b3b00ae8353097390e05bc27934ceefa32ae0d0f3779dd84ac8f629123883"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-Thin.woff2",
+    "sha256": "2540ac21e9f0c9146ccc59c35856502fe5717f2f9a426a88cbb5085acb458d20",
+    "previousSha256": "84d234f44c8be006fd029b7979c95fb82c88fbb0cbd5af48c4ba08e1eada17e8"
+  },
+  {
+    "file": "fonts/webfonts/Velioo-ThinOblique.woff2",
+    "sha256": "f7f41c180142d3248204e93f5dd12e369dcfa34f26160dc9aa012403fb68052d",
+    "previousSha256": "91c04e03a744afcfb46b149c0c2c4ccb0848ad2d1a62124f8d6975038bc10384"
+  },
+  {
+    "file": "fonts/webfonts/VeliooVariable.woff2",
+    "sha256": "0a290dd7b741c98214c5b8a0a8a9eb4a03425b5b243488490534a0d74ce87af1",
+    "previousSha256": "bae5db66743046561969df13b1f0cb173072222540a837a9389b6372d49994f1"
+  },
+  {
+    "file": "fonts/webfonts/VeliooVariableFriendly.woff2",
+    "sha256": "06bfb587a741273426ac0eee007baa7976b237af5f406c3e2392df876718b273",
+    "previousSha256": "0b180dcc1c83e84e5568f4a98145a4b5aba0e890126dea391844c1a9f848590b"
+  }
+]
