@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb.velioo" format="2">
+  <anchor x="205" y="1097" name="_top"/>
+  <anchor x="205" y="1399" name="top"/>
+  <outline>
+    <contour>
+      <point x="151.88575152832107" y="1190.15" type="curve" smooth="yes"/>
+      <point x="251.22199600000002" y="1190.15" type="line" smooth="yes"/>
+      <point x="251.22866975551503" y="1190.15"/>
+      <point x="251.23072124728768" y="1190.1511177444877"/>
+      <point x="251.23433970097665" y="1190.1567254004663" type="curve" smooth="yes"/>
+      <point x="383.0100437209183" y="1394.374570373779" type="line" smooth="yes"/>
+      <point x="383.0157895537122" y="1394.3834749104649"/>
+      <point x="383.0122343930448" y="1394.3899999999999"/>
+      <point x="383.00163697033537" y="1394.3899999999999" type="curve" smooth="yes"/>
+      <point x="247.788004" y="1394.3899999999999" type="line" smooth="yes"/>
+      <point x="247.78147038938343" y="1394.3899999999999"/>
+      <point x="247.77937499547664" y="1394.3886690551158"/>
+      <point x="247.77659781533993" y="1394.3827550600045" type="curve" smooth="yes"/>
+      <point x="151.87669535332665" y="1190.164257730825" type="line" smooth="yes"/>
+      <point x="151.8725279545771" y="1190.1553832701784"/>
+      <point x="151.87594728107283" y="1190.15"/>
+    </contour>
+  </outline>
+</glyph>

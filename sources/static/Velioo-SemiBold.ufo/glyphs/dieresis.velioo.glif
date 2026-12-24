@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.velioo" format="2">
+  <outline>
+    <contour>
+      <point x="398.24" y="0.0" type="curve" smooth="yes"/>
+      <point x="472.71999999999997" y="0.0"/>
+      <point x="532.5" y="59.77999999999997"/>
+      <point x="532.5" y="134.26" type="curve" smooth="yes"/>
+      <point x="532.5" y="207.76"/>
+      <point x="472.71999999999997" y="267.53999999999996"/>
+      <point x="398.24" y="267.53999999999996" type="curve" smooth="yes"/>
+      <point x="322.78000000000003" y="267.53999999999996"/>
+      <point x="263.0" y="207.76"/>
+      <point x="263.0" y="134.26" type="curve" smooth="yes"/>
+      <point x="263.0" y="59.77999999999997"/>
+      <point x="322.78000000000003" y="0.0"/>
+    </contour>
+    <contour>
+      <point x="827.74" y="0.0" type="curve" smooth="yes"/>
+      <point x="902.22" y="0.0"/>
+      <point x="962.98" y="59.77999999999997"/>
+      <point x="962.98" y="134.26" type="curve" smooth="yes"/>
+      <point x="962.98" y="207.76"/>
+      <point x="902.22" y="267.53999999999996"/>
+      <point x="827.74" y="267.53999999999996" type="curve" smooth="yes"/>
+      <point x="753.2600000000001" y="267.53999999999996"/>
+      <point x="692.5" y="207.76"/>
+      <point x="692.5" y="134.26" type="curve" smooth="yes"/>
+      <point x="692.5" y="59.77999999999997"/>
+      <point x="753.2600000000001" y="0.0"/>
+    </contour>
+  </outline>
+</glyph>

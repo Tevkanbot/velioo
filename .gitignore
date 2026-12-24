@@ -1,0 +1,7 @@
+.venv/
+.work/
+upstream/
+__pycache__/
+*.log
+*.partial
+/Velioo-*.zip

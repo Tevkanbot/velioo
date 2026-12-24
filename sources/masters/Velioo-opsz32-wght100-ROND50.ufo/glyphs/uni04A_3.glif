@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04A3" format="2">
+  <advance width="1036"/>
+  <unicode hex="04A3"/>
+  <anchor x="518" y="1056" name="top"/>
+  <anchor x="518" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="873.417" y="543.961" type="line" smooth="yes"/>
+      <point x="873.417" y="552.314"/>
+      <point x="866.646" y="559.085"/>
+      <point x="858.293" y="559.085" type="curve" smooth="yes"/>
+      <point x="174.05" y="559.085" type="line" smooth="yes"/>
+      <point x="165.697" y="559.085"/>
+      <point x="158.926" y="552.314"/>
+      <point x="158.926" y="543.961" type="curve" smooth="yes"/>
+      <point x="158.926" y="528.06" type="line" smooth="yes"/>
+      <point x="158.926" y="519.707"/>
+      <point x="165.697" y="512.936"/>
+      <point x="174.05" y="512.936" type="curve" smooth="yes"/>
+      <point x="858.293" y="512.936" type="line" smooth="yes"/>
+      <point x="866.646" y="512.936"/>
+      <point x="873.417" y="519.707"/>
+      <point x="873.417" y="528.06" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="174.45" y="1040.876" type="line" smooth="yes"/>
+      <point x="174.45" y="1049.229"/>
+      <point x="167.679" y="1056.0"/>
+      <point x="159.326" y="1056.0" type="curve" smooth="yes"/>
+      <point x="144.873" y="1056.0" type="line" smooth="yes"/>
+      <point x="136.52" y="1056.0"/>
+      <point x="129.749" y="1049.229"/>
+      <point x="129.749" y="1040.876" type="curve" smooth="yes"/>
+      <point x="129.749" y="15.124" type="line" smooth="yes"/>
+      <point x="129.749" y="6.771"/>
+      <point x="136.52" y="0.0"/>
+      <point x="144.873" y="0.0" type="curve" smooth="yes"/>
+      <point x="159.326" y="0.0" type="line" smooth="yes"/>
+      <point x="167.679" y="0.0"/>
+      <point x="174.45" y="6.771"/>
+      <point x="174.45" y="15.124" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="896.794" y="1040.876" type="line" smooth="yes"/>
+      <point x="896.794" y="1049.229"/>
+      <point x="890.023" y="1056.0"/>
+      <point x="881.67" y="1056.0" type="curve" smooth="yes"/>
+      <point x="867.217" y="1056.0" type="line" smooth="yes"/>
+      <point x="858.864" y="1056.0"/>
+      <point x="852.093" y="1049.229"/>
+      <point x="852.093" y="1040.876" type="curve" smooth="yes"/>
+      <point x="852.093" y="15.124" type="line" smooth="yes"/>
+      <point x="852.093" y="6.771"/>
+      <point x="858.864" y="0.0"/>
+      <point x="867.217" y="0.0" type="curve" smooth="yes"/>
+      <point x="881.67" y="0.0" type="line" smooth="yes"/>
+      <point x="890.023" y="0.0"/>
+      <point x="896.794" y="6.771"/>
+      <point x="896.794" y="15.124" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="987.656" y="-304.876" type="line" smooth="yes"/>
+      <point x="987.656" y="-313.229"/>
+      <point x="994.427" y="-320.0"/>
+      <point x="1002.78" y="-320.0" type="curve" smooth="yes"/>
+      <point x="1017.264" y="-320.0" type="line" smooth="yes"/>
+      <point x="1025.6" y="-320.0"/>
+      <point x="1032.357" y="-313.243"/>
+      <point x="1032.357" y="-304.907" type="curve" smooth="yes"/>
+      <point x="1032.357" y="30.994" type="line" smooth="yes"/>
+      <point x="1032.357" y="39.364"/>
+      <point x="1025.572" y="46.148"/>
+      <point x="1017.202" y="46.148" type="curve" smooth="yes"/>
+      <point x="898.24" y="46.148" type="line" smooth="yes"/>
+      <point x="889.888" y="46.148"/>
+      <point x="883.117" y="39.378"/>
+      <point x="883.117" y="31.025" type="curve" smooth="yes"/>
+      <point x="883.117" y="15.124" type="line" smooth="yes"/>
+      <point x="883.117" y="6.771"/>
+      <point x="889.888" y="0.0"/>
+      <point x="898.24" y="0.0" type="curve" smooth="yes"/>
+      <point x="985.085" y="0.0" type="line" smooth="yes"/>
+      <point x="986.505" y="0.0"/>
+      <point x="987.656" y="-1.151"/>
+      <point x="987.656" y="-2.571" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f0"><title>Velioo 1.0.3-ru.2 — проба шрифта</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/velioo.css"><link rel="stylesheet" href="/velioo-ui.css"><link rel="stylesheet" href="/demo/style.css">
+</head><body>
+<header><a class="wordmark" href="/">Velioo<span> / Велио</span></a><nav aria-label="Разделы спесимена">
+<button data-page="type" aria-pressed="true">Набор</button><button data-page="compare" aria-pressed="false">Сравнение</button><button data-page="features" aria-pressed="false">Фичи и покрытие</button><button data-page="products" aria-pressed="false">Сценарии</button></nav></header>
+<main><div class="heading"><div><p class="eyebrow">Кириллица для Allo</p><h1 id="page-title">Проба шрифта</h1></div><a href="/download" class="download" download="Velioo-RU.zip">Скачать пакет <span aria-hidden="true">↓</span></a></div>
+<div class="workbench"><div class="work">
+<section id="type" aria-label="Набор текста">
+<div class="sheet"><div class="sheet-top"><strong id="sheet-name">Velioo Variable</strong><span id="sheet-size"></span></div>
+<textarea aria-label="Текст образца" id="sample" spellcheck="false">Тихая гавань</textarea>
+<div class="sheet-bottom"><span>Введите свой текст</span><span id="sheet-location"></span></div></div>
+<div class="presets" id="presets" aria-label="Текстовые пресеты"></div>
+<div class="detail-block"><h2>Подключение</h2><p class="sub">Файл и настройки текущего образца. Пути указаны от корня сайта.</p><button id="copy">Скопировать CSS</button><pre id="css"></pre></div></section>
+<section id="compare" hidden><h2>Общая латиница</h2><label class="sub" for="latin-input">Один текст для обоих семейств</label><input id="latin-input" value="Affetto → Velioo 104" spellcheck="false">
+<div class="two"><article><h3>Allo <small>v1.0.3</small></h3><div id="original" lang="en"></div></article><article><h3>Velioo</h3><div id="latin" lang="en"></div></article></div>
+<h2>Два алфавита</h2><div class="two"><article><h3>Русский</h3><div class="selected">Лёд уходит. Город дышит.</div></article><article><h3>Латиница</h3><div class="selected" lang="en">Ice drifts along the river.</div></article></div>
+<div class="mixed selected">PDF готов — счёт № 104 на 1 290 ₽</div>
+<h2>Матрица осей</h2><p class="sub">Полный вариативный файл. В каждой ячейке три строки со скруглением 0, 50 и 100.</p><div id="matrix"></div>
+<h2>Контрольный набор</h2><div id="review-sheet"></div>
+<details id="oblique-details"><summary>Девять Oblique · Text / Friendly</summary><div id="oblique-proof"></div></details>
+<details><summary>Первые пробы Дд, Лл, Жж и остальных сложных форм</summary><img src="/demo/pilot.png" loading="lazy" alt="11 пар пробных букв и строки на двух алфавитах в Regular, Black и Oblique" style="max-width:100%;height:auto"></details></section>
+<section id="features" hidden><h2>OpenType</h2><p class="sub">Каждая пара изолирует одну фичу. Флажки применяются вместе к тексту в образце.</p>
+<div class="mixed selected" id="combined" contenteditable="true" role="textbox" aria-label="Текст для комбинации фич" spellcheck="false">Велио / Velioo 00:10 → 1/2</div><div id="feature-grid"></div>
+<h2>Покрытие кириллицы</h2><div class="coverage" id="coverage"></div><div class="probe selected">ГА Го То Та Уд РЛ ФА • Дядя Фёдор, съешь щуку.<br>А́ Е́ Ё́ И́ О́ У́ Ы́ Э́ Ю́ Я́<br>а́ е́ ё́ и́ о́ у́ ы́ э́ ю́ я́<br>Ёё Йй / Ёё Йй</div>
+<h2>Протокол проверки</h2><div id="results"></div></section>
+<section id="products" hidden aria-label="Сценарии использования">
+<h2>Поиск · профиль Velioo UI</h2>
+<p class="sub">Интерфейсный файл использует вес 400–700 и фиксирует оптический размер и скругление. Поле ввода отключает контекстные подстановки.</p>
+<div id="first-screen" class="product-sample velioo-ui" lang="ru">
+  <label for="query">Поисковый запрос</label>
+  <input id="query" class="velioo-literal" type="search" value="Ё́лка, Блок рекламы, а+1">
+  <p class="result-title">Тёмная тема · Настройки поиска</p>
+  <p class="short-row">Ё́лка у дома · <span lang="uk">Ї́сти разом</span><br>Счёт № 104 на 1 290 ₽. <span lang="uk">Київ · Ї́сти</span></p>
+  <p class="velioo-id" lang="en">INV-I1l0 · O0Il · 011-I1I</p>
+</div>
+<label class="product-control"><input id="simulate-fallback" type="checkbox"> Показать временный шрифт</label>
+<h2>Многоязычный интерфейс</h2>
+<div class="product-sample velioo-ui" lang="ru">
+  <p lang="uk">Київ · Ґанок · Є квитки</p>
+  <p lang="be">Мінск · Усход · вярнуцца ў пошук</p>
+  <p lang="kk">Әлия, құжатты жаңартыңыз · Өңдеу</p>
+  <p lang="el">Αθήνα · Αναζήτηση</p>
+  <p lang="ar" dir="rtl">نتائج البحث · Velioo</p>
+  <p lang="he" dir="rtl">תוצאות חיפוש · PDF</p>
+  <p lang="ja">東京 · 検索結果 · PDF</p>
+</div>
+<h2>Слайд · Black Display</h2>
+<div class="product-sample slide-proof"><small>900 · opsz 32 · ROND 100</small><div>Тёмная тема<br>Гёте · Блок рекламы</div></div>
+<h2>Документ · статические Regular и Oblique</h2>
+<p class="product-sample doc-proof">У берега всё ещё лежал лёд. <em>Фёдор шёл вдоль фьорда и щурился на солнце.</em> «Тёмная сторона озера» — подпись к рисунку. Лист <strong>№ 104</strong>, абзац 12. <em>В блоке «Дьяково» отмечены мельчайшие подробности.</em></p>
+</section></div>
+<aside><div class="aside-title"><h2>Настройки</h2><button id="settings-toggle" type="button" aria-expanded="true">Свернуть</button><button id="reset" title="Сбросить все настройки">Сбросить</button></div>
+<label for="family">Сборка</label><select id="family"><option value="full">Вариативная</option><option value="friendly">Friendly</option><option value="static">Статическая</option></select>
+<div id="style-wrap" hidden><label for="style">Начертание</label><select id="style"></select></div>
+<div id="axes"></div><div class="divider"></div><div id="type-controls"></div>
+<div class="file-box"><span class="eyebrow">Файл в браузере</span><code id="file"></code><span id="load" role="status"></span></div></aside>
+</div></main><footer><span>Velioo · Русское расширение Allo</span><a href="/OFL.txt">SIL OFL 1.1</a><a href="https://allo.joshpuckett.me/">Спесимен Джоша Пакетта ↗</a></footer>
+<script type="module" src="/demo/app.js"></script></body></html>

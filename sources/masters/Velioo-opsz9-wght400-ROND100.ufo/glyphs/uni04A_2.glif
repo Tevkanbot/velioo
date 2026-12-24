@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04A2" format="2">
+  <advance width="1565"/>
+  <unicode hex="04A2"/>
+  <anchor x="782" y="1490" name="top"/>
+  <anchor x="782" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="195.363" y="114.68" type="line" smooth="yes"/>
+      <point x="195.363" y="51.342"/>
+      <point x="234.802" y="0.0"/>
+      <point x="283.456" y="0.0" type="curve" smooth="yes"/>
+      <point x="292.729" y="0.0" type="line" smooth="yes"/>
+      <point x="341.383" y="0.0"/>
+      <point x="380.823" y="51.342"/>
+      <point x="380.823" y="114.68" type="curve" smooth="yes"/>
+      <point x="380.823" y="659.364" type="line" smooth="yes"/>
+      <point x="380.823" y="670.131"/>
+      <point x="389.551" y="678.859"/>
+      <point x="400.319" y="678.859" type="curve" smooth="yes"/>
+      <point x="1135.367" y="678.859" type="line" smooth="yes"/>
+      <point x="1146.134" y="678.859"/>
+      <point x="1154.863" y="670.131"/>
+      <point x="1154.863" y="659.364" type="curve" smooth="yes"/>
+      <point x="1154.863" y="114.68" type="line" smooth="yes"/>
+      <point x="1154.863" y="51.342"/>
+      <point x="1194.302" y="0.0"/>
+      <point x="1242.956" y="0.0" type="curve" smooth="yes"/>
+      <point x="1252.229" y="0.0" type="line" smooth="yes"/>
+      <point x="1300.883" y="0.0"/>
+      <point x="1340.323" y="51.342"/>
+      <point x="1340.323" y="114.68" type="curve" smooth="yes"/>
+      <point x="1340.323" y="1375.32" type="line" smooth="yes"/>
+      <point x="1340.323" y="1438.658"/>
+      <point x="1300.883" y="1490.0"/>
+      <point x="1252.229" y="1490.0" type="curve" smooth="yes"/>
+      <point x="1242.956" y="1490.0" type="line" smooth="yes"/>
+      <point x="1194.302" y="1490.0"/>
+      <point x="1154.863" y="1438.658"/>
+      <point x="1154.863" y="1375.32" type="curve" smooth="yes"/>
+      <point x="1154.863" y="864.608" type="line" smooth="yes"/>
+      <point x="1154.863" y="853.84"/>
+      <point x="1146.134" y="845.112"/>
+      <point x="1135.367" y="845.112" type="curve" smooth="yes"/>
+      <point x="400.319" y="845.112" type="line" smooth="yes"/>
+      <point x="389.551" y="845.112"/>
+      <point x="380.823" y="853.84"/>
+      <point x="380.823" y="864.608" type="curve" smooth="yes"/>
+      <point x="380.823" y="1375.32" type="line" smooth="yes"/>
+      <point x="380.823" y="1438.658"/>
+      <point x="341.383" y="1490.0"/>
+      <point x="292.729" y="1490.0" type="curve" smooth="yes"/>
+      <point x="283.456" y="1490.0" type="line" smooth="yes"/>
+      <point x="234.802" y="1490.0"/>
+      <point x="195.363" y="1438.658"/>
+      <point x="195.363" y="1375.32" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="1308.58" y="-205.32" type="line" smooth="yes"/>
+      <point x="1308.58" y="-268.658"/>
+      <point x="1345.951" y="-320.0"/>
+      <point x="1392.054" y="-320.0" type="curve" smooth="yes"/>
+      <point x="1400.84" y="-320.0" type="line" smooth="yes"/>
+      <point x="1446.943" y="-320.0"/>
+      <point x="1484.417" y="-268.763"/>
+      <point x="1484.544" y="-205.556" type="curve" smooth="yes"/>
+      <point x="1485.056" y="49.365" type="line" smooth="yes"/>
+      <point x="1485.183" y="112.833"/>
+      <point x="1433.839" y="164.281"/>
+      <point x="1370.37" y="164.281" type="curve" smooth="yes"/>
+      <point x="1348.782" y="164.281" type="line" smooth="yes"/>
+      <point x="1285.445" y="164.281"/>
+      <point x="1234.102" y="129.346"/>
+      <point x="1234.102" y="86.248" type="curve" smooth="yes"/>
+      <point x="1234.102" y="78.034" type="line" smooth="yes"/>
+      <point x="1234.102" y="34.936"/>
+      <point x="1249.941" y="0.0"/>
+      <point x="1269.479" y="0.0" type="curve" smooth="yes"/>
+      <point x="1289.085" y="0.0" type="line" smooth="yes"/>
+      <point x="1299.852" y="0.0"/>
+      <point x="1308.58" y="-8.728"/>
+      <point x="1308.58" y="-19.496" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

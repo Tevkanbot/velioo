@@ -1,0 +1,305 @@
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-BlackOblique.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-BlackOblique.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-BlackOblique.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-BoldOblique.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-BoldOblique.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-BoldOblique.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-ExtraBoldOblique.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-ExtraBoldOblique.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-ExtraBoldOblique.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-ExtraLight.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-ExtraLightOblique.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-ExtraLightOblique.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-ExtraLightOblique.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-LightOblique.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-LightOblique.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-LightOblique.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-MediumOblique.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-MediumOblique.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-MediumOblique.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Oblique.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-Oblique.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-Oblique.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-SemiBoldOblique.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-SemiBoldOblique.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-SemiBoldOblique.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Static";
+  src: url("./fonts/webfonts/Velioo-ThinOblique.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/Velioo-ThinOblique.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/Velioo-ThinOblique.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo";
+  src: url("./fonts/webfonts/VeliooVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Velioo Friendly";
+  src: url("./fonts/webfonts/VeliooVariableFriendly.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.velioo { font-family: "Velioo", sans-serif; font-synthesis: none; }
